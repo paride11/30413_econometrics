@@ -2,7 +2,7 @@
 
 Group assignment for **Econometrics 30413**, focused on the paper *“Illuminating the Effects of the US-China Tariff War on China’s Economy”* by Davin Chor and Bingjing Li.
 
-The project analyzes how the 2018–2022 U.S.-China tariff war affected Chinese economic activity, using night-time luminosity as a proxy for local GDP and manufacturing employment.  [oai_citation:0‡30413_econometrics.pdf](sediment://file_0000000032b471fc9df90fb1188463b5)
+The project analyzes how the 2018–2022 U.S.-China tariff war affected Chinese economic activity, using night-time luminosity as a proxy for local GDP and manufacturing employment.
 
 ## Project Overview
 
